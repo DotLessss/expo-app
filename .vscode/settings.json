@@ -1,0 +1,12 @@
+{
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.formatOnSave": true,
+  "eslint.codeActionsOnSave.mode": "all",
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "tailwindCSS.experimental.classRegex": [
+    ["className\\s*=\\s*['\"]([^'\"]*)['\"]", 1],
+    ["cva\\((?:`|['\"])([^'\"`]*)(?:`|['\"])", 1],
+    ["clsx\\((?:`|['\"])([^'\"`]*)(?:`|['\"])", 1],
+    ["cn\\((?:`|['\"])([^'\"`]*)(?:`|['\"])", 1]
+  ]
+}
