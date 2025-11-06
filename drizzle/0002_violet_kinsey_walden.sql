@@ -1,0 +1,1 @@
+ALTER TYPE "public"."plant_enum" ADD VALUE 'cherry';

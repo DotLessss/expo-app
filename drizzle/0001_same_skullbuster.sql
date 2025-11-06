@@ -1,0 +1,1 @@
+CREATE INDEX "sensor_reading_sensor_time_idx" ON "sensor_reading" USING btree ("sensor_id","created_at" DESC NULLS LAST);
